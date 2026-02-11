@@ -1,0 +1,77 @@
+// .menu {
+//   background-color: #95b9c9;
+// }
+.menu {
+  width: 630px;
+  height: 130px;
+  background-color: white;
+  border-radius: 20px;
+  margin-left: 400px;
+  padding-left: 10px;
+  margin-top: 50px;
+  display: flex;
+
+  img {
+    width: 150px;
+    height: 110px;
+    border-radius: 10px;
+
+    margin-top: 10px;
+  }
+  //   button {
+  //     width: 120px;
+  //     height: 35px;
+  //     margin-top: 15px;
+  //     border-radius: 10px;
+  //     border: none;
+  //     background-color: #ddaa27;
+  //     font-size: 18px;
+  //     color: white;
+  //     margin-left: 200px;
+  //   }
+}
+.menu2 {
+  background-color: rgba(100, 148, 237, 0.641);
+  height: 800px;
+  padding-top: 50px;
+  margin-top: 10px;
+  //   button {
+  //     width: 120px;
+  //     height: 35px;
+  //     margin-top: 15px;
+  //     border-radius: 10px;
+  //     border: none;
+  //     background-color: #ddaa27;
+  //     font-size: 18px;
+  //     color: white;
+  //   }
+}
+.order {
+  margin-left: 30px;
+}
+.count {
+  display: flex;
+  gap: 10px;
+  margin-left: 200px;
+  button {
+    margin-top: 10px;
+    width: 40px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: #ddaa27;
+    border: none;
+  }
+}
+.plus1 {
+  button {
+    width: 120px;
+    height: 35px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    font-size: 18px;
+    color: white;
+    margin-left: 200px;
+  }
+}

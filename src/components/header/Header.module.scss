@@ -1,0 +1,13 @@
+.header1 {
+  display: flex;
+  justify-content: space-between;
+  img {
+    margin-left: 100px;
+  }
+}
+.header2 {
+  display: flex;
+  gap: 80px;
+  position: relative;
+  right: 100px;
+}
